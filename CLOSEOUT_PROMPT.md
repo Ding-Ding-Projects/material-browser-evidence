@@ -1,33 +1,39 @@
-# Gallery continuation
+# Gallery continuation, 2026-11-01
 
-Repository: `Ding-Ding-Projects/material-browser-evidence`. Default branch: `main`.
+Repository: `Ding-Ding-Projects/material-browser-evidence`, branch `main`.
 
-## Requested delivery
+## Preserved delivery
 
-Publish all 40 original images in the product's publication-approved inventory through the existing gallery. Preserve every existing historical page and image path. Keep each image bound to its own source revision, image hash, source inventory, recorded date when available, and evidence limits. Do not claim product behavior beyond the linked source evidence.
+The expanded gallery is deployed from `b47ef18809fbe7b9fc450dc928f4a1d185727fc5`.
+Build and deployment run41322462247 completed successfully. The exact root build.bat passed.
+All45live routes passed: five core files and40original images returned HTTP200 and matched
+the deployed bytes. All40image SHA-256 values match the inventory. The live inventory hash is
+`969a4db5edc42d307045055c9fd5545a2ff14f5b8c4bb7238ee7ae325ac0085d`.
 
-## Source and staging
+The source approval inventory is pinned to productd82ebd2df19bb86cef00b038d03e05d7b02058d2;
+newest image source remains62563ae1626f966bd063ce0e38c53353de84ba22. Thirty originals were
+added and ten existing WorldLens originals remain byte-identical. Nineteen capture timestamps
+come from source records;21remain explicitly unavailable. Historical images/pages are retained.
 
-The product approval list is pinned to `Ding-Ding-Projects/material-browser` revision `d82ebd2df19bb86cef00b038d03e05d7b02058d2`; the 40-entry list and evidence files are unchanged from `51ef65b96fc663d01b573308f7dcb0e88a16eedc`. The newest three original images are bound to capture source `62563ae1626f966bd063ce0e38c53353de84ba22`.
+Public homepage: https://ding-ding-projects.github.io/material-browser-evidence/
+The product README's exact backlink and the stored repository homepage were verified.
 
-All 40 image SHA-256 values match the approved source bytes. Thirty new original images have been added under `public/images/material-browser/`; the existing ten WorldLens images were rechecked and left byte-identical. The staged `public/evidence.json` has 40 unique rows and links to each source image and source inventory. Nineteen images have validated UTC capture times; 21 source inventories do not record a timestamp and remain undated.
+## Verification boundaries and corrections
 
-## Current verification
+The actual staged candidate passed the complete publication scan:37text files,56binary files,
+zero findings. An earlier unchanged-index scan did not cover the new candidate and was not
+used for transmission. Editable public copy was corrected and independently read back.
+Historical technical identifiers remained unchanged under exact existing reviewed bindings.
 
-- The exact root `build.bat` completed with exit code 0.
-- All 40 built image paths exist and their built bytes match the inventory SHA-256 values.
-- `git diff --check` passed.
-- The gallery homepage source already links to the correct gallery URL, and the repository homepage field matches: https://ding-ding-projects.github.io/material-browser-evidence/.
-- The expanded deployment, live page and image URLs, and current browser interaction remain unverified.
-- The GitHub Wiki is enabled but its wiki repository is uninitialized. Prepared pages are under `docs/wiki/pending/`; publication remains pending.
+No new browser session was launched in this preservation finish. Current filters, keyboard
+provenance disclosure and viewport behavior remain unverified. Historical browser evidence
+does not establish this revision's interaction. Wiki publication remains pending because its
+repository is uninitialized; prepared pages remain in docs/wiki/pending/.
 
-## Remaining steps
+## Next steps
 
-1. Run the publication-language scanner against the staged candidate and resolve any finding without weakening its rules.
-2. Finish the public handoff and evidence record with exact build, source, and route results.
-3. Commit the reviewed gallery source, push `main`, and read back the exact remote SHA.
-4. Verify the GitHub Pages deployment for that exact `main` revision.
-5. Verify the live gallery, evidence article, all 40 current image URLs and hashes, filters, keyboard provenance disclosure, and supported desktop and narrow viewports through the authorized isolated browser route.
-6. Record the deployment revision, run, live route/hash counts, and any unavailable wiki or broader interface proof in `HANDOFF.md`, `ROADMAP.md`, and this file, then commit and push the final verified handoff.
-
-The existing 22 October archive and prior 24 October verification stay intact. The gallery's existing UI does not receive a broader feature redesign in this bounded publication task.
+Verify current browser interaction after the account preservation boundary is lifted.
+Publish the prepared wiki through its supported repository once initialized. Preserve
+the existing interface feature gaps; this publication is not whole-product acceptance.
+No release, installed update or cleanup deletion occurred. Product timer repair and its
+incomplete runtime verdict remain in the Material Browser repository.
