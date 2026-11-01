@@ -5,6 +5,6 @@
 - [Gallery inventory](../../public/evidence.json)
 - [Historical gallery and exact inventory](../../public/archive/2026-10-22/index.html)
 
-The current refresh contains ten WorldLens-style captures from source `284fc88f94487a7716099469daadeec258d97b07`. The source inventory, coverage, sanitized provenance and runtime summary accompany the gallery without changing their bytes. The route is an unpackaged Linux Electron capture, and actual Electron interface zoom is distinguished from CSS viewport dimensions and physical display scale. Selected inspected images do not establish every state in the measured matrix.
+The refreshed gallery inventory contains all 40 original images approved by the product at source revision `d82ebd2df19bb86cef00b038d03e05d7b02058d2`. The latest three images are bound to capture source `62563ae1626f966bd063ce0e38c53353de84ba22`. All 40 source PNGs matched their approved SHA-256 values and were visually reviewed; each card retains its image hash, source image path, source inventory and available limits. Capture times appear only when the source records provide them.
 
-The earlier eight images and their capture claims remain unchanged in the dated archive. Earlier scale exclusions belong to that older run and are not applied to the new evidence. See the repository handoff for staging, build and live verification status.
+The earlier eight images and their capture claims remain unchanged in the dated archive. Prior WorldLens images retain their original paths and bytes. See the repository handoff for current staging, build and live verification status.
